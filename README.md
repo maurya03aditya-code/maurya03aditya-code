@@ -1,10 +1,14 @@
-&#x20;\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=180&text=Aditya%20Maurya&fontSize=45&fontAlignY=35&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=180\&text=Aditya%20Maurya\&fontSize=45\&fontAlignY=35\&animation=fadeIn)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Aditya%20Maurya&fontSize=45&fontAlignY=35&animation=fadeIn" />
 
-\<h3 align="center">Learning. Building. Becoming a Software Engineer.\</h3>
+<h3 align="center">Learning. Building. Becoming a Software Engineer.</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=IT+Student;Aspiring+Software+Developer;Learning+Java+%26+DSA;Exploring+Backend+Development;Always+Learning](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&center=true\&vCenter=true\&width=700\&lines=IT+Student;Aspiring+Software+Developer;Learning+Java+%26+DSA;Exploring+Backend+Development;Always+Learning)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=IT+Student;Aspiring+Software+Developer;Learning+Java+%26+DSA;Exploring+Backend+Development;Always+Learning" />
+</p>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,java,html,css,js,git,github,vscode](https://skillicons.dev/icons?i=c,java,html,css,js,git,github,vscode)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,html,css,js,git,github,vscode" />
+</p>
 
 ---
 
@@ -109,13 +113,13 @@ Aditya@github:~$ _
 
 ## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=maurya03aditya-code&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=maurya03aditya-code\&show_icons=true\&theme=github_dark\&hide_border=true)" height="160" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code\&layout=compact\&theme=github_dark\&hide_border=true)" height="160" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=maurya03aditya-code&show_icons=true&theme=github_dark&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code&layout=compact&theme=github_dark&hide_border=true" height="160" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Still learning. Still building. 🚀\</i>
-\</p>
+<p align="center">
+  <i>Still learning. Still building. 🚀</i>
+</p>
