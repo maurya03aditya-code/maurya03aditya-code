@@ -157,19 +157,29 @@ Stay curious. Keep building.
 
 ## `07` / FIND ME ONLINE
 
+<!-- FIND ME ONLINE -->
+
+<h2 align="center">07 / FIND ME ONLINE</h2>
+
 <div align="center">
 
-<a href="https://github.com/maurya03aditya-code">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=900&color=8B7BFF&center=true&vCenter=true&width=350&lines=Let's+connect+and+build+something.;Open+to+learning+and+collaborating." />
 
+<br/>
+
+<a href="https://github.com/maurya03aditya-code">
+  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;&nbsp;
 <a href="https://github.com/maurya03aditya-code?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-252B64?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/PROJECTS-30265C?style=for-the-badge&logo=git&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:252B64,100:7657C5&height=2&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7657C5,100:252B64&height=2&section=footer" />
+
+<br/>
 
 **BUILDING MY OWN PATH, ONE COMMIT AT A TIME.**
 
