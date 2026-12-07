@@ -25,7 +25,7 @@ user:
 currently_learning:
   - Java
   - Data Structures & Algorithms
-  - Web Development
+  -  MERN Stack
 
 exploring:
   - Backend Development
@@ -51,7 +51,7 @@ I believe in learning by doing — one concept and one project at a time.
 
 <img src="https://skillicons.dev/icons?i=c,java,js" />
 
-### Web Development
+###  MERN Stack
 
 <img src="https://skillicons.dev/icons?i=html,css" />
 
