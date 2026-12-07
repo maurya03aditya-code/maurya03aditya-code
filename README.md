@@ -1,125 +1,143 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Aditya%20Maurya&fontSize=45&fontAlignY=35&animation=fadeIn" />
 
-<h3 align="center">Learning. Building. Becoming a Software Engineer.</h3>
+<!-- HEADER -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090D1A,50:172554,100:312E81&text=ADITYA%20MAURYA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=IT+Student;Aspiring+Software+Developer;Learning+Java+%26+DSA;Exploring+Backend+Development;Always+Learning" />
-</p>
+  <h3>Curious Mind. Creative Code. Continuous Growth.</h3>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,html,css,js,git,github,vscode" />
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=IT+Student;Aspiring+Software+Developer;Java+%26+DSA+Learner;Exploring+Web+Development;Building+One+Project+at+a+Time" />
 
----
+  <br/>
 
-## About
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Learning-Every%20Day-7C3AED?style=flat-square" />
+</div>
 
-Interested in technology, problem-solving, and building things through code.
-
-Currently learning programming fundamentals, strengthening my DSA skills, and exploring web and backend development.
+<br/>
 
 ---
 
-## Current Missions
+## 01 / A LITTLE ABOUT ME
 
-📚 **Java & DSA**
+Hey! I'm **Aditya Maurya**, a BE Information Technology student who enjoys exploring technology and turning ideas into projects.
 
-Improving programming logic and problem-solving skills.
+I'm currently working on my programming fundamentals, improving my problem-solving skills and exploring different areas of software development.
 
-🛠️ **Study Tracker**
-
-A simple project to organize study activities and track progress.
-
-🌱 **Developer Journey**
-
-Exploring backend development and AI/ML.
+- 🎓 Information Technology Student
+- 💻 Learning Java and Data Structures & Algorithms
+- 🌐 Exploring Web and Backend Development
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🚀 Working towards becoming a Software Engineer
 
 ---
 
-## Current Quest
+## 02 / TECHNOLOGIES
 
-```text
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<div align="center">
 
-Current Quest
-─────────────
+### Languages & Web
+<img src="https://skillicons.dev/icons?i=c,java,html,css,js" />
 
-[✓] Learn C Programming
-[✓] Explore HTML & CSS
-[◉] Learn Java
-[◉] Practice Data Structures & Algorithms
-[◉] Build Real-World Projects
+### Tools & Environment
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-Learning Path
-─────────────
-
-[◉] Java & DSA
-[◉] JavaScript
-[◉] Backend Development
-[◉] Database Management
-[◉] AI & Machine Learning
-
-Next Objectives
-───────────────
-
-[○] Build Full-Stack Projects
-[○] Explore Open Source
-[○] Become a Better Problem Solver
-[○] Software Engineering Internship
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
+</div>
 
 ---
 
-## Terminal
+## 03 / WHAT I'M WORKING ON
 
-```console
-Aditya@github:~$ whoami
-
-Aditya Maurya
-
-Aditya@github:~$ ls
-
-Study-Tracker/
-Learning/
-Projects/
-
-Aditya@github:~$ echo $FOCUS
-
-Java & DSA
-Web Development
-Backend Engineering
-Artificial Intelligence
-
-Aditya@github:~$ _
-```
-
----
-
-## Beyond Code
-
-♟️ Always curious about learning new things.
-
-🎵 Interested in music and singing.
-
-💡 I believe consistency and curiosity make a great developer.
+<table>
+<tr>
+<td width="50%">
+<h3>📚 Java & DSA</h3>
+Improving logic, understanding data structures and practising problem-solving.
+</td>
+<td width="50%">
+<h3>🌐 Web Development</h3>
+Learning how websites work and building projects with HTML, CSS and JavaScript.
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>⚙️ Backend Development</h3>
+Exploring server-side programming and database concepts.
+</td>
+<td width="50%">
+<h3>🤖 AI & ML</h3>
+Exploring machine learning and intelligent applications.
+</td>
+</tr>
+</table>
 
 ---
 
-> "Code. Learn. Build. Repeat."
+## 04 / SELECTED PROJECT
+
+<div align="center">
+
+### 📌 Study Tracker
+
+A simple study management project designed to organize study activities and track progress.
+
+<a href="https://github.com/maurya03aditya-code?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-Visit%20GitHub-2563EB?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 ---
 
-## GitHub Statistics
+## 05 / MY LEARNING ROADMAP
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maurya03aditya-code&show_icons=true&theme=github_dark&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code&layout=compact&theme=github_dark&hide_border=true" height="160" />
-</p>
+| Area | Current Focus |
+|:---|:---|
+| Programming | Java |
+| Problem Solving | Data Structures & Algorithms |
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Exploring fundamentals |
+| Databases | Learning database concepts |
+| AI / ML | Exploring the basics |
 
 ---
 
-<p align="center">
-  <i>Still learning. Still building. 🚀</i>
-</p>
+## 06 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maurya03aditya-code&theme=tokyonight" />
+
+<br/><br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maurya03aditya-code&theme=tokyonight" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maurya03aditya-code&theme=tokyonight" />
+
+</div>
+
+---
+
+## 07 / BEYOND THE CODE
+
+🎵 Music and singing
+
+🧠 Learning new things and exploring ideas
+
+💡 Building skills through consistency and practice
+
+---
+
+<div align="center">
+
+### LET'S CONNECT
+
+<a href="https://github.com/maurya03aditya-code">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"Think. Build. Learn. Repeat."**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:090D1A,50:172554,100:312E81" />
+
+</div>
