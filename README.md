@@ -1,27 +1,53 @@
-# 💫 About Me:
-# Hi, I'm Aditya Kumar Maurya 👋<br><br>🎓 BE Information Technology Student  <br>💻 Aspiring Software Developer | Tech Enthusiast<br><br>I'm an IT student who enjoys learning new technologies, solving problems, and building projects. Currently, I'm focusing on improving my programming skills and developing a strong foundation in software development.<br><br>### 🚀 Currently Learning<br>- Java & Data Structures and Algorithms<br>- HTML, CSS & JavaScript<br>- Backend Development<br>- Exploring AI & Machine Learning<br><br>### 🛠️ Tech Stack<br>- **Languages:** C, Java, JavaScript<br>- **Frontend:** HTML, CSS<br>- **Tools:** Git, GitHub, VS Code<br><br>### 📌 What I'm Working On<br>- Building small projects to improve my development skills.<br>- Practicing DSA and problem-solving.<br>- Exploring full-stack development and AI/ML.<br><br>### 🎯 Goals<br>- Become a skilled software engineer.<br>- Build meaningful real-world projects.<br>- Contribute to open-source projects.<br>- Keep learning and improving every day.<br><br>### 📫 Connect With Me<br>- GitHub: [@maurya03aditya-code](https://github.com/maurya03aditya-code)<br><br>---<br><br>*"Learning by building, improving by doing."*
+# Hey, I'm Aditya Maurya 👋
 
+### 💻 IT Student | Aspiring Software Developer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aditya-maurya-970b12375/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://in.pinterest.com/maurya03aditya/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Aditya Maurya) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maurya03aditya@gmail.com) 
+I’m a technology enthusiast who loves learning, building projects, and exploring new ideas through code.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=maurya03aditya-code&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=maurya03aditya-code&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=maurya03aditya-code&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=maurya03aditya-code&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=maurya03aditya-code&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Currently focused on improving my programming skills and becoming a better developer every day.
 
 ---
-[![](https://komarev.com/ghpvc/?username=maurya03aditya-code&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👨‍💻 About Me
+
+- 🎓 BE Information Technology Student
+- 🌱 Currently learning Java & Data Structures and Algorithms
+- 💻 Exploring Web Development and Backend Development
+- 🤖 Interested in AI & Machine Learning
+- 🔨 Learning by building real-world projects
+- 🎯 Working towards becoming a Software Engineer
+
+### 🛠️ Tech Stack
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,java,js,html,css,git,github,vscode](https://skillicons.dev/icons?i=c,java,js,html,css,git,github,vscode)" />
+\</p>
+
+### 🚀 Current Focus
+
+- Strengthening DSA and problem-solving.
+- Building projects using programming concepts.
+- Learning backend and full-stack development.
+- Exploring AI/ML technologies.
+
+### 📂 Featured Project
+
+**Study Tracker**
+
+A simple study management project designed to help organize study activities and track progress.
+
+🔗 [Explore My Projects](https://github.com/maurya03aditya-code?tab=repositories)
+
+### 📊 GitHub Statistics
+
+\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=maurya03aditya-code&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=maurya03aditya-code\&show_icons=true\&theme=github_dark\&hide_border=true)" height="160" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code\&layout=compact\&theme=github_dark\&hide_border=true)" height="160" /> \</p>
+
+### 🤝 Connect With Me
+
+
+
+---
+
+\<p align="center">
+&#x20; \<i>"Learning by building. Growing by improving."\</i> 🚀
+\</p>
