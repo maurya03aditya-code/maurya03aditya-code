@@ -19,12 +19,15 @@ Currently learning programming fundamentals, strengthening my DSA skills, and ex
 ## Current Missions
 
 📚 **Java & DSA**
+
 Improving programming logic and problem-solving skills.
 
 🛠️ **Study Tracker**
+
 A simple project to organize study activities and track progress.
 
 🌱 **Developer Journey**
+
 Exploring backend development and AI/ML.
 
 ---
@@ -32,7 +35,7 @@ Exploring backend development and AI/ML.
 ## Current Quest
 
 ```text
-━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Current Quest
 ─────────────
@@ -60,7 +63,7 @@ Next Objectives
 [○] Become a Better Problem Solver
 [○] Software Engineering Internship
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
 ---
@@ -104,10 +107,14 @@ Aditya@github:~$ _
 
 ---
 
+## GitHub Statistics
+
 \<p align="center">
 &#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=maurya03aditya-code&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=maurya03aditya-code\&show_icons=true\&theme=github_dark\&hide_border=true)" height="160" />
 &#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=maurya03aditya-code\&layout=compact\&theme=github_dark\&hide_border=true)" height="160" />
 \</p>
+
+---
 
 \<p align="center">
 &#x20; \<i>Still learning. Still building. 🚀\</i>
